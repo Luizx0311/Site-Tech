@@ -1,6 +1,6 @@
 @charset "UTF-8";
 
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap--');
 
 @font-face {
     font-family:"idroid" ;
@@ -23,6 +23,24 @@ back dos links: #86E1AE
 back do link hover do header : #268B51
 
 */
+
+:root{
+    --cor1:#025821 ;
+    --cor2:#299056;
+    --cor3:#26A359;
+    --cor4:#C5EBD6;
+    --cor5:#84E1AD ;
+    --cor6:#256341;
+    --cor7:#146233;
+    --cor8:#8BE0AF;
+    --cor9:#1A5C38;
+
+
+    --fonte1:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; /*Padrão*/
+    --fonte2:'Bebas Neue', Arial, Helvetica, sans-serif;/*h1 do header*/
+    --fonte3:'idroid' , 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /*h1 e h2 do main*/
+}
+
 *{
     margin:0px;
     padding:0px;
@@ -30,148 +48,168 @@ back do link hover do header : #268B51
 
 header{
     margin:0px ;
-    background-image:linear-gradient(to top , #023816 ,#299056, #26A359);
+    background-image:linear-gradient(to top , var(--cor1) ,var(--cor2), var(--cor3));
     color:white;
     padding:10px 0px;
-    
 }
-header > article {
-padding: 30px;
 
+header > article {
+    padding: 30px;
+    text-shadow: 0px 20px 4px rgba(0, 0, 0, 0.5);
 }
-article > h1{
-    font-family: 'Bebas Neue', Arial, Helvetica, sans-serif;
+
+header h1{
+    font-family:var(--fonte2) ;
     font-size: 3em;
     font-weight: bold;
     text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
-article > p {
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+header p {
+    font-family: var(--fonte1);
     text-align: center;
+    max-width:526px;
+    margin:auto;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
 }
+nav{
+    background-color: var(--cor1);
+    padding:10px;
+}
+
 nav > a{
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family: var(--fonte1);
     color:white;
     text-decoration: none;
     font-weight: 600;
-    padding: 4px 6px 6px 6px;
-    margin:0px 3px 0px 6px;
-    border-radius: 5px;
-}
-nav > a:hover{
-    background-color: #C5EBD6;
-    color:#023816;
+    padding: 3px 5px 5px 4px;
+    margin:0px 1px;
+    border-radius: 8px;
     transition: 0.3s;
+}
 
+nav > a:hover{
+    background-color: var(--cor4);
+    color:var(--cor1);
 }
-main{
+
+
+body{
     margin: auto;
-    background-color: #84E1AD ;
-    padding: 0px 0px 30px 0px ;
-    
+    background-color: var(--cor5);
+    padding: 0px;
 }
-main > .corpo{
-    margin: 0px auto ;
-    width: 75%;
+
+.corpo{
+    margin: 0 auto 2em;
+    min-width: 200px;
+    max-width: 900px;
     background-color: white;
     padding:30px;
-    box-shadow:1px 0px 12px rgba(0, 0, 0, 0.521) ;
+    box-shadow:1px 1px 12px rgba(0, 0, 0, 0.5) ;
+    border-radius: 0 0 10px 10px;
 }
+
 strong{
-    color:#256341
+    color:var(--cor7)
 }
+
 .corpo > h1{
-    font-family: 'idroid' , 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family:var(--fonte3) ;
     font-weight: normal;
     font-size: 2em;
-    color:#183227;
+    color:var(--cor1);
     text-align: left;
     margin-bottom: 0.5em;
-    
 }
+
 .corpo > p{
     text-align: justify;
     text-indent:2.1em;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family: var(--fonte1);
     font-size: 17px;
 }
+
 .corpo > h2{
-    font-family: 'idroid' , 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: var(--fonte3);
     margin: 15px 0px;
     padding:7px 10px;
-    color:#146233;
-    background-image: linear-gradient(to right ,#8BE0AF , #fff);
-    
+    color:var(--cor7);
+    background-image: linear-gradient(to right , var(--cor8), transparent);
 }
+
 .linktxt{
     text-decoration: none;
-    background-color: #8BE0AF;
-    color:#146233;
+    background-color: var(--cor8);
+    color:var(--cor7);
     padding: 1px 5px;
-
 }
+
 .linktxt::after{
     content: '🔗';
 }
+
 img{
     display: block;
     margin:auto;
     padding:10px 0px;
-}
-
-.video{
-    margin: 0px auto ;
-    width: 75%;
-    background-color: #1A5C38;
-    padding: 0px 30px;
-    box-shadow:1px 0px 12px rgba(0, 0, 0, 0.521) ;
-    
-}
-figure{
-    background-color:  #1A5C38;
-    width: 90%;
-    display:block;
-    margin:  0em auto;
-    padding: 10px;
-
-}
-iframe{
     width: 100%;
-
 }
 
-main > .corpo2{
-    margin: 0px auto ;
-    width: 75%;
-    background-color: white;
-    padding:30px;
-    border-radius: 0 0 10px 10px;
-    box-shadow:1px 1px 12px rgba(0, 0, 0, 0.521) ;
+.bugdroid{
+    max-width: 450px;
 }
-.title\.table{
-    background-color: #2FA866;
+
+figure{
+    background-color: var(--cor9);
+    display:block;
+    margin:  2em -1.9em ;
+    padding:  10px 3px;
+}
+
+iframe{
+    display: block;
+    max-width: 700px;
+    width: 100%;
+    margin:auto;
+    border-radius: 7px ;
+}
+
+h3{
+    background-color: var(--cor6);
     text-align: left;
     padding: 7px;
-    color: #fff;
+    color: white;
     border-radius: 10px 10px 0px 0px ;
     text-indent: 10px;
+    font-family: var(--fonte2);
+    font-size: 1.5em;
+    letter-spacing:.1em;
+    text-shadow:1px 1px 5px rgba(0, 0, 0, 0.5) ;
 }
+
 .table{
-    background-color:  #C5EBD6;
-    border-radius:0px 0px 10px 10px;
+    background-color: var(--cor8);
+    border-radius:10px;
+    margin:0px 0px 20px 0px;
+    box-shadow:1px 1px 5px rgba(0, 0, 0, 0.5) ;
     
 }
+
 .table > p{
     padding: 10px;
     text-align: justify;
     text-indent: 2em;
+    font-family: var(--fonte1);
 } 
+
 ul{
     padding: 20px;
     list-style: none;
     column-count: 2; 
-    column-gap: 10px; 
 }
+
 li > a{
     color:black;
 }
@@ -180,25 +218,25 @@ li::before{
     content:'✔ '
 }
 
-.final > p{
-    padding:10px 0px ;
-    text-align: justify;
-}
 footer{
-    background-color: #1A5C38;
-
+    background-color: var(--cor9);
+    font-family: var(--fonte1);
+    width:100%;
 }
+
 footer > aside{
     color: white;
     text-align: center;
     padding:5px
 }
+
 aside > a{
-    color: #fff;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: var(--cor0);
+    font-family: var(--fonte1);
     text-decoration: none;
     font-weight:bold ;
 }
+
 aside > a:hover{
     text-decoration: underline;
 }
