@@ -25,15 +25,14 @@ back do link hover do header : #268B51
 */
 
 :root{
-    --cor1:#025821 ;
+    --cor1:#025821;
     --cor2:#299056;
     --cor3:#26A359;
     --cor4:#C5EBD6;
-    --cor5:#84E1AD ;
+    --cor5:#84E1AD;
     --cor6:#256341;
     --cor7:#146233;
-    --cor8:#8BE0AF;
-    --cor9:#1A5C38;
+    --cor8:#1A5C38;
 
 
     --fonte1:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; /*Padrão*/
@@ -104,7 +103,7 @@ body{
 .corpo{
     margin: 0 auto 2em;
     min-width: 200px;
-    max-width: 900px;
+    max-width: 500px;
     background-color: white;
     padding:30px;
     box-shadow:1px 1px 12px rgba(0, 0, 0, 0.5) ;
@@ -136,12 +135,12 @@ strong{
     margin: 15px 0px;
     padding:7px 10px;
     color:var(--cor7);
-    background-image: linear-gradient(to right , var(--cor8), transparent);
+    background-image: linear-gradient(to right , var(--cor5), transparent);
 }
 
 .linktxt{
     text-decoration: none;
-    background-color: var(--cor8);
+    background-color: var(--cor5);
     color:var(--cor7);
     padding: 1px 5px;
 }
@@ -162,7 +161,7 @@ img{
 }
 
 figure{
-    background-color: var(--cor9);
+    background-color: var(--cor8);
     display:block;
     margin:  2em -1.9em ;
     padding:  10px 3px;
@@ -190,7 +189,7 @@ h3{
 }
 
 .table{
-    background-color: var(--cor8);
+    background-color: var(--cor5);
     border-radius:10px;
     margin:0px 0px 20px 0px;
     box-shadow:1px 1px 5px rgba(0, 0, 0, 0.5) ;
@@ -219,7 +218,7 @@ li::before{
 }
 
 footer{
-    background-color: var(--cor9);
+    background-color: var(--cor8);
     font-family: var(--fonte1);
     width:100%;
 }
