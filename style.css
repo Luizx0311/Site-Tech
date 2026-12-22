@@ -103,7 +103,7 @@ body{
 .corpo{
     margin: 0 auto 2em;
     min-width: 200px;
-    max-width: 500px;
+    max-width: 900px;
     background-color: white;
     padding:30px;
     box-shadow:1px 1px 12px rgba(0, 0, 0, 0.5) ;
